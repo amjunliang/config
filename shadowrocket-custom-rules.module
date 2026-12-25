@@ -40,6 +40,9 @@ DOMAIN-KEYWORD,tjshuchen,DIRECT
 DOMAIN-SUFFIX,tailscale.com,PROXY
 DOMAIN-SUFFIX,tailscale.io,PROXY
 
+# Apple App Store
+DOMAIN-SUFFIX,apps.apple.com,PROXY
+
 # Apple Account
 DOMAIN,account.apple.com,DIRECT
 DOMAIN,idmsa.apple.com,DIRECT
